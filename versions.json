@@ -1,0 +1,119 @@
+{
+  "versions": [
+    {
+      "version": "1.0.0",
+      "releaseDate": "2026-01-16",
+      "status": "stable",
+      "buildType": "Production"
+    },
+    {
+      "version": "0.9.5",
+      "releaseDate": "2026-01-15",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.9.0",
+      "releaseDate": "2026-01-10",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.8.0",
+      "releaseDate": "2026-01-05",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.7.5",
+      "releaseDate": "2025-12-28",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.7.0",
+      "releaseDate": "2025-12-22",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.6.5",
+      "releaseDate": "2025-12-18",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.6.0",
+      "releaseDate": "2025-12-15",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.5.5",
+      "releaseDate": "2025-12-12",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.5.0",
+      "releaseDate": "2025-12-08",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.4.5",
+      "releaseDate": "2025-12-05",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.4.0",
+      "releaseDate": "2025-12-02",
+      "status": "beta",
+      "buildType": "Pre-Release"
+    },
+    {
+      "version": "0.3.5",
+      "releaseDate": "2025-11-28",
+      "status": "alpha",
+      "buildType": "Early-Access"
+    },
+    {
+      "version": "0.3.0",
+      "releaseDate": "2025-11-25",
+      "status": "alpha",
+      "buildType": "Early-Access"
+    },
+    {
+      "version": "0.2.5",
+      "releaseDate": "2025-11-20",
+      "status": "alpha",
+      "buildType": "Early-Access"
+    },
+    {
+      "version": "0.2.0",
+      "releaseDate": "2025-11-15",
+      "status": "alpha",
+      "buildType": "Early-Access"
+    },
+    {
+      "version": "0.1.0",
+      "releaseDate": "2025-12-01",
+      "status": "alpha",
+      "buildType": "Early-Access"
+    }
+  ],
+  "metadata": {
+    "projectName": "GlobalStats.xyz",
+    "currentVersion": "1.0.0",
+    "currentReleaseDate": "2026-01-16",
+    "latestStable": "1.0.0",
+    "latestBeta": "0.9.5",
+    "latestAlpha": "0.3.0",
+    "statusDefinitions": {
+      "stable": "Production-ready release for general use",
+      "beta": "Pre-release version with new features, testing recommended",
+      "alpha": "Early-access development version with core functionality"
+    }
+  }
+}
