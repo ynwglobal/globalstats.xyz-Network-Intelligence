@@ -1,0 +1,481 @@
+{
+  "versions": [
+    {
+      "version": "1.0.0",
+      "releaseDate": "2026-01-16",
+      "status": "stable",
+      "highlights": [
+        "Official Enterprise Release - GlobalStats.xyz Network Intelligence Platform v1.0.0",
+        "Complete UI/UX Overhaul with optimized scaling and responsive design",
+        "Seamless Loading Experience with zero-flicker fade-out transitions",
+        "Full-featured Tor Network support with SOCKS5 proxy integration",
+        "Comprehensive security fixes addressing critical callback serialization issues",
+        "Production-ready stability with enterprise-grade error handling"
+      ],
+      "changes": {
+        "features": [
+          "Global Back to Dashboard navigation button with intelligent positioning and responsive behavior",
+          "Seamless loading screen transition with CSS fade-out effect and zero UI blocking",
+          "Custom loading page integration with base64 encoding for embedded HTML delivery",
+          "Optimized UI scaling and viewport management for multi-monitor environments",
+          "Threaded navigation system preventing UI freezing during page transitions",
+          "Enhanced system information module displaying hostname and local IP configuration",
+          "Comprehensive Tor network information page with configuration guides and link references",
+          "Export functionality for security scan results in JSON format",
+          "Settings persistence system with automatic configuration saving and loading",
+          "Custom background image support with asset directory integration"
+        ],
+        "bugFixes": [
+          "Resolved pywebview callback serialization errors in check_connection() method",
+          "Fixed incorrect return value handling in get_my_ip() causing callback failures",
+          "Corrected get_system_info() return statement removal preventing undefined reference errors",
+          "Eliminated double-loading race condition during application initialization",
+          "Fixed JavaScript exception 'window.pywebview._returnValuesCallbacks undefined' errors",
+          "Corrected latency integer formatting for consistent millisecond display",
+          "Resolved modal initialization crash due to missing system information return data",
+          "Fixed z-index collision between Tor donation button and back navigation button",
+          "Corrected navigate() method to prevent return value serialization failures"
+        ],
+        "improvements": [
+          "Optimized Back to Dashboard button sizing and fixed positioning for enhanced accessibility",
+          "Refactored navigation logic to utilize background threading for improved stability",
+          "Enhanced connectivity check response formatting for accelerated UI state updates",
+          "Strengthened error handling mechanisms for system information retrieval operations",
+          "Streamlined application startup sequence with pre-injected HTML content loading",
+          "Improved script injection methods preventing async callback conflicts",
+          "Enhanced logging verbosity for debugging navigation and connection issues"
+        ]
+      }
+    },
+    {
+      "version": "0.9.5",
+      "releaseDate": "2026-01-15",
+      "status": "beta",
+      "highlights": [
+        "Navigation system refactored",
+        "Tor network integration improvements"
+      ],
+      "changes": {
+        "features": [
+          "Tor network information page with enhanced layout and visual hierarchy",
+          "Navigate function enhanced with filesystem existence verification",
+          "Placeholder content system for graceful fallback on missing resources",
+          "Page transition animations with CSS-based fade effects"
+        ],
+        "bugFixes": [
+          "Corrected navigate() method return statement handling for pywebview compatibility",
+          "Improved Tor page placeholder implementation with fallback HTML content",
+          "Fixed page loading error handling to prevent undefined reference exceptions"
+        ]
+      }
+    },
+    {
+      "version": "0.9.0",
+      "releaseDate": "2026-01-10",
+      "status": "beta",
+      "highlights": [
+        "Major UI overhaul with modern design",
+        "Enhanced documentation pages"
+      ],
+      "changes": {
+        "features": [
+          "Network Help documentation page with comprehensive tool descriptions and usage guides",
+          "API and usage documentation page detailing REST endpoints and integration patterns",
+          "Privacy Policy page with data handling and compliance information",
+          "Terms of Service page establishing user agreements and platform policies",
+          "Tor network information page with installation guides and proxy configuration",
+          "Internal page navigation system with seamless inter-page transitions",
+          "Settings persistence system with JSON-based configuration storage",
+          "About modal displaying system information and application metadata"
+        ],
+        "improvements": [
+          "Enhanced error messaging for network connectivity issues",
+          "Multi-level logging system supporting debug, info, warning, and error levels",
+          "Improved page navigation responsiveness with threaded execution",
+          "Better styling consistency across documentation pages"
+        ]
+      }
+    },
+    {
+      "version": "0.8.0",
+      "releaseDate": "2026-01-05",
+      "status": "beta",
+      "highlights": [
+        "Custom loading page support",
+        "Enhanced security scanning"
+      ],
+      "changes": {
+        "features": [
+          "Custom loading page support with embedded HTML5 content via base64 encoding",
+          "Loading screen fade-out animation with configurable duration timing",
+          "Expanded security audit probe paths for comprehensive vulnerability detection",
+          "WordPress-specific vulnerability detection including version disclosure scanning",
+          "Enhanced backup file detection with comprehensive file extension coverage",
+          "Security probe configuration with customizable detection signatures"
+        ],
+        "improvements": [
+          "Refined loading screen display timing for optimal visual presentation",
+          "Improved asset path handling and resource directory management",
+          "Enhanced probe path organization for maintainability"
+        ]
+      }
+    },
+    {
+      "version": "0.7.5",
+      "releaseDate": "2025-12-28",
+      "status": "beta",
+      "highlights": [
+        "Tor network support",
+        "SOCKS proxy integration"
+      ],
+      "changes": {
+        "features": [
+          "Tor SOCKS5 proxy enable/disable functionality with automatic port detection",
+          "SOCKS5 proxy support for transparent network request routing",
+          "Tor connectivity detection with timeout-based fallback mechanisms",
+          "Multi-port Tor support accommodating both daemon (9050) and browser bundle (9150) ports",
+          "Tor-specific error handling with detailed logging and status reporting",
+          "Proxy authentication support for credential-based proxy connections"
+        ],
+        "improvements": [
+          "Enhanced proxy detection logic with improved validation mechanisms",
+          "Refined async network handling utilizing aiohttp-socks integration",
+          "Better connection state management for proxy switching operations"
+        ]
+      }
+    },
+    {
+      "version": "0.7.0",
+      "releaseDate": "2025-12-22",
+      "status": "beta",
+      "highlights": [
+        "Layer 7 DDoS attack simulation",
+        "Advanced concurrent request handling"
+      ],
+      "changes": {
+        "features": [
+          "Layer7Manager class implementing advanced HTTP-layer attack simulation",
+          "Multi-method HTTP support including GET, POST, HEAD, OPTIONS, and custom methods",
+          "Custom HTTP header injection for sophisticated request manipulation",
+          "Request payload spoofing and User-Agent randomization capabilities",
+          "Thread-based concurrent connection management with configurable worker pools",
+          "Attack duration control with real-time event logging and status reporting",
+          "IP spoofing simulation with custom X-Forwarded-For header injection"
+        ],
+        "improvements": [
+          "Optimized ThreadPoolExecutor utilization for maximum concurrent throughput",
+          "Refined async/await implementation for non-blocking operation execution",
+          "Enhanced request filtering and validation to prevent malformed payloads",
+          "Improved connection pooling for efficient resource utilization"
+        ]
+      }
+    },
+    {
+      "version": "0.6.5",
+      "releaseDate": "2025-12-18",
+      "status": "beta",
+      "highlights": [
+        "Enhanced VPN/Proxy detection",
+        "Multi-indicator analysis system"
+      ],
+      "changes": {
+        "features": [
+          "Advanced multi-indicator VPN detection system utilizing behavioral analysis",
+          "ISP and connection type classification with datacenter identification",
+          "ASN (Autonomous System Number) lookup integration for network ownership verification",
+          "Threat intelligence scoring based on IP reputation databases",
+          "Configurable indicator weighting system for custom detection profiles",
+          "Category-based risk assessment with vulnerability scoring algorithms",
+          "ProxyCheck.io integration for real-time proxy and VPN detection"
+        ],
+        "improvements": [
+          "Enhanced detection accuracy through multi-source data correlation",
+          "Refined scoring algorithm incorporating behavioral heuristics",
+          "Expanded security indicator coverage with emerging threat detection",
+          "Improved performance through cached indicator lookups"
+        ]
+      }
+    },
+    {
+      "version": "0.6.0",
+      "releaseDate": "2025-12-15",
+      "status": "beta",
+      "highlights": [
+        "Website security auditing",
+        "Comprehensive security scanning"
+      ],
+      "changes": {
+        "features": [
+          "Automated security probe path detection with 15+ signature-based checks",
+          "WAF (Web Application Firewall) fingerprinting and identification",
+          "TLS/SSL certificate chain analysis with vulnerability detection",
+          "HTTP header-based vulnerability scanning including security header verification",
+          "Secure cookie attribute analysis with best-practice recommendations",
+          "Content freshness scoring measuring cache-control and expiration policies",
+          "VirusTotal threat intelligence integration for malware detection",
+          "Google Safe Browsing API integration for phishing and malware identification",
+          "Subdomain enumeration via Certificate Transparency (CT) logs"
+        ],
+        "improvements": [
+          "Enhanced detection accuracy through signature-based pattern matching",
+          "Superior categorization system organizing findings by vulnerability type",
+          "Optimized concurrent check execution utilizing thread pooling",
+          "Comprehensive recommendations system with remediation guidance"
+        ]
+      }
+    },
+    {
+      "version": "0.5.5",
+      "releaseDate": "2025-12-12",
+      "status": "beta",
+      "highlights": [
+        "Port scanning capabilities",
+        "Network service detection"
+      ],
+      "changes": {
+        "features": [
+          "High-performance port scanning with optimized threading architecture",
+          "Network service identification through protocol-specific probing",
+          "Port state detection with open, closed, and filtered classification",
+          "Comprehensive common ports database with service mapping",
+          "Banner grabbing capability for service version identification",
+          "Configurable network timeout parameters for varying network conditions",
+          "Parallel scanning execution across multiple targets"
+        ],
+        "improvements": [
+          "Accelerated scanning performance through optimized thread allocation",
+          "Robust error handling for unreachable targets and timeout scenarios",
+          "Enhanced service detection accuracy with protocol-specific fingerprinting",
+          "Improved resource management preventing connection exhaustion"
+        ]
+      }
+    },
+    {
+      "version": "0.5.0",
+      "releaseDate": "2025-12-08",
+      "status": "beta",
+      "highlights": [
+        "Domain WHOIS lookup",
+        "DNS resolution and analysis"
+      ],
+      "changes": {
+        "features": [
+          "RDAP (Registration Data Access Protocol) query system for authoritative domain/IP data",
+          "Domain registration details retrieval including registrant information",
+          "IP ownership and ASN information lookup",
+          "DNS record resolution including A, MX, NS, and TXT records",
+          "Nameserver enumeration and validation",
+          "Mail server identification through MX record analysis",
+          "Registrar information extraction from RDAP responses"
+        ],
+        "improvements": [
+          "Comprehensive domain and IP ownership analysis capabilities",
+          "Enhanced RDAP parsing for structured data extraction",
+          "Improved fallback handling for legacy DNS queries"
+        ]
+      }
+    },
+    {
+      "version": "0.4.5",
+      "releaseDate": "2025-12-05",
+      "status": "beta",
+      "highlights": [
+        "GUI application with pywebview",
+        "Modern responsive interface"
+      ],
+      "changes": {
+        "features": [
+          "PyWebView-based native GUI with embedded Chromium browser engine",
+          "Responsive design supporting multiple screen sizes and resolutions",
+          "Real-time data updates with WebSocket-like event propagation",
+          "Tab-based navigation system for organized tool access",
+          "Settings management interface with persistent configuration storage",
+          "Dark-themed UI with optimized contrast and readability",
+          "Modal dialogs for about, settings, and help information"
+        ],
+        "improvements": [
+          "Enhanced user experience with modern interface design",
+          "Streamlined tool interaction through organized dashboard layout",
+          "Improved accessibility with responsive component sizing"
+        ]
+      }
+    },
+    {
+      "version": "0.4.0",
+      "releaseDate": "2025-12-02",
+      "status": "beta",
+      "highlights": [
+        "IP geolocation services",
+        "Enhanced IP information lookup"
+      ],
+      "changes": {
+        "features": [
+          "Comprehensive IP geolocation database integration with dual-source fallback",
+          "City, country, and region detection with administrative boundary resolution",
+          "Geographic coordinates (latitude/longitude) with timezone information",
+          "ISP and autonomous system (AS) information retrieval",
+          "IP reputation checking against known threat databases",
+          "Multi-source geolocation data with fallback provider support",
+          "Connection type classification (residential, mobile, datacenter)"
+        ],
+        "improvements": [
+          "Enhanced accuracy through multi-source data correlation",
+          "Optimized performance via intelligent caching mechanisms",
+          "Improved fallback handling for API provider outages"
+        ]
+      }
+    },
+    {
+      "version": "0.3.5",
+      "releaseDate": "2025-11-28",
+      "status": "alpha",
+      "highlights": [
+        "API key management",
+        "Configuration system"
+      ],
+      "changes": {
+        "features": [
+          "VirusTotal API integration for malware and threat detection",
+          "Google Safe Browsing API integration for phishing and malware identification",
+          "JSON-based settings file generation and persistence",
+          "Environment variable support for secure credential management",
+          "API key validation and sanitization against injection attacks",
+          "Configuration file automatic creation on first launch"
+        ],
+        "improvements": [
+          "Centralized configuration management reducing manual setup",
+          "Enhanced API key handling with security best practices",
+          "Improved credential injection protection mechanisms"
+        ]
+      }
+    },
+    {
+      "version": "0.3.0",
+      "releaseDate": "2025-11-25",
+      "status": "alpha",
+      "highlights": [
+        "Core VPN detection",
+        "Proxy identification system"
+      ],
+      "changes": {
+        "features": [
+          "Core VPN/Proxy detection utilizing IP reputation data",
+          "IP blacklist checking against known proxy provider databases",
+          "Known VPN provider detection through ASN fingerprinting",
+          "HTTP proxy header analysis identifying X-Forwarded-For headers",
+          "Mobile network identification via carrier-specific ASN patterns"
+        ],
+        "improvements": [
+          "Foundational VPN detection accuracy with behavioral heuristics",
+          "Initial threat assessment capabilities through IP classification"
+        ]
+      }
+    },
+    {
+      "version": "0.2.5",
+      "releaseDate": "2025-11-20",
+      "status": "alpha",
+      "highlights": [
+        "Basic IP validation",
+        "Network utility functions"
+      ],
+      "changes": {
+        "features": [
+          "Comprehensive IP address validation supporting IPv4 and IPv6 formats",
+          "Private IP range detection (RFC 1918 compliance verification)",
+          "IP range utility functions for subnet calculations",
+          "CIDR notation parsing and validation",
+          "Loopback and special address identification"
+        ]
+      }
+    },
+    {
+      "version": "0.2.0",
+      "releaseDate": "2025-11-15",
+      "status": "alpha",
+      "highlights": [
+        "Session management",
+        "User agent rotation"
+      ],
+      "changes": {
+        "features": [
+          "HTTP session management with connection pooling for performance optimization",
+          "Randomized User-Agent selection from comprehensive browser database",
+          "Request retry logic with exponential backoff for transient failures",
+          "Configurable timeout parameters for varying network conditions",
+          "SSL/TLS certificate verification with optional bypass for testing"
+        ]
+      }
+    },
+    {
+      "version": "0.1.0",
+      "releaseDate": "2025-12-01",
+      "status": "alpha",
+      "highlights": [
+        "Project initialization",
+        "Core infrastructure setup"
+      ],
+      "changes": {
+        "features": [
+          "IPTools base class architecture providing core functionality abstractions",
+          "Basic IP information retrieval via primary and fallback APIs",
+          "Comprehensive logging system with multiple severity levels (DEBUG, INFO, WARNING, ERROR)",
+          "Configuration framework supporting environment variables and JSON settings",
+          "Session initialization and API client setup"
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "projectName": "GlobalStats.xyz Premium IP Geolocation & VPN Detection Tool",
+    "projectDescription": "A comprehensive network intelligence platform for IP geolocation, VPN/Proxy detection, security auditing, and network analysis.",
+    "initialRelease": "2025-12-01",
+    "currentVersion": "1.0.0",
+    "currentReleaseDate": "2026-01-16",
+    "status": "Stable - Production Ready",
+    "author": "Network Intelligence Team",
+    "license": "Proprietary",
+    "repository": "Private",
+    "keywords": [
+      "IP Geolocation",
+      "VPN Detection",
+      "Network Security",
+      "Proxy Detection",
+      "Security Audit",
+      "Port Scanning",
+      "WHOIS Lookup",
+      "DNS Resolution",
+      "Threat Intelligence",
+      "DDoS Simulation"
+    ]
+  },
+  "futureRoadmap": [
+    {
+      "version": "1.1.0 (Q1 2026)",
+      "plannedFeatures": [
+        "AI-Driven Anomaly Detection Engine for Network Traffic",
+        "Real-time Packet Capture & Visualizer (Wireshark-lite integration)",
+        "Automated Penetration Testing Report Generator (PDF/HTML)",
+        "Dark Web Credential Leak Monitoring Module"
+      ]
+    },
+    {
+      "version": "1.2.0 (Q2 2026)",
+      "plannedFeatures": [
+        "IoT Device Fingerprinting & Vulnerability Scanner",
+        "Multi-hop Proxy Chaining & Rotation Support",
+        "Headless Mode for CI/CD Pipeline Integration",
+        "Blockchain Transaction Analysis & Tracking"
+      ]
+    },
+    {
+      "version": "2.0.0 (Late 2026)",
+      "plannedFeatures": [
+        "Plugin System for Community Extensions",
+        "Cloud-Sync for Settings & Scan History",
+        "Collaborative Team Workspaces",
+        "Native Mobile Companion App (iOS/Android)"
+      ]
+    }
+  ]
+}
