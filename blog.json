@@ -1,1 +1,22 @@
-
+[
+    {
+        "title": "GlobalStats Desktop: Enterprise Network Intelligence",
+        "date": "Jan 22, 2026",
+        "summary": "We are proud to announce the general availability of GlobalStats v1.0.0 as a standalone Windows executable. This release unifies advanced IP geolocation, threat intelligence, security auditing, and dark web monitoring into a single, high-performance desktop application."
+    },
+    {
+        "title": "Tor-Enabled Threat Intelligence",
+        "date": "Jan 10, 2026",
+        "summary": "Discover how to leverage our integrated Tor proxy for secure dark web enumeration. This capability allows analysts to safely query hidden services and monitor onion sites for potential data leaks using our robust multi-engine search architecture."
+    },
+    {
+        "title": "Enhanced Anonymity: Full Tor Network Integration",
+        "date": "Feb 20, 2025",
+        "summary": "We have integrated full Tor network support, enabling users to route all analysis traffic through the Tor network for maximum privacy. This update empowers our Dark Web Search module and facilitates anonymous security auditing operations."
+    },
+    {
+        "title": "Validating Infrastructure Resilience",
+        "date": "Feb 10, 2025",
+        "summary": "A technical deep dive into Application Layer (L7) stress testing. Explore how GlobalStats utilizes advanced concurrency controls and browser impersonation to simulate realistic traffic loads, ensuring your infrastructure is resilient against sophisticated HTTP flood vectors."
+    }
+]
